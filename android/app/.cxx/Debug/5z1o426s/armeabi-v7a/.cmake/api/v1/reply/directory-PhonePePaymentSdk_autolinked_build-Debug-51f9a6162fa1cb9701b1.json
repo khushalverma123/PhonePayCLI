@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "PhonePePaymentSdk_autolinked_build",
+		"source" : "/home/khushal/Khushal/React-Native/PhonePeApp/node_modules/react-native-phonepe-pg/android/build/generated/source/codegen/jni"
+	}
+}
